@@ -1,3 +1,21 @@
+#nl{
+  text-decoration: none;
+  margin-right: 20px;
+  background-color: lightblue;
+  border-radius: 5px;
+  
+}
+nav{
+  background-color: cyan;
+  padding: 10px;
+}
+#nl:hover{
+  background-color:pink;
+  color: wheat;
+  padding: 5px;
+  border-radius: 5px;
+}
+
 .App {
   text-align: center;
 }
